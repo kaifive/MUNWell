@@ -1,5 +1,8 @@
 import { jsPDF } from "jspdf";
-import 'jspdf-autotable'
+import { applyPlugin } from 'jspdf-autotable'
+
+// autotable v5 no longer patches jsPDF on import; layouts call doc.autoTable().
+applyPlugin(jsPDF)
 
 import defaultLogo from '../assets/branding/Logo.png'
 
