@@ -59,7 +59,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.13.14",
-    "auto-changelog": "~2.2.1",
+    "auto-changelog": "~2.7.0",
     "gh-pages": "^6.1.1"
   },
   "scripts": {
